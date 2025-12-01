@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Khalid - Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        ul li {
+            margin-bottom: 5px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Syed Khalid</h1>
+    <p><strong>Cloud & DevOps Enthusiast | ECE Graduate (JNTUA)</strong></p>
+
+    <!-- About Me -->
+    <div class="section">
+        <h2>About Me</h2>
+        <p>
+            I am Syed Khalid, a passionate Cloud & DevOps beginner with a Bachelor's degree in 
+            Electronics and Communication Engineering (ECE) from JNTUA University. 
+            I focus on building secure and scalable cloud solutions using AWS.
+        </p>
+    </div>
+
+    <!-- Description -->
+    <div class="section">
+        <h2>Description</h2>
+        <p>
+            I have hands-on experience with AWS services such as IAM, VPC, S3, SNS, SQS, and Lambda. 
+            I enjoy designing cloud architectures, managing permissions, and working with serverless 
+            and event-driven systems. I aim to grow as a Cloud/DevOps engineer and contribute to real-world projects.
+        </p>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>AWS IAM – Users, Groups, Roles, Policies</li>
+            <li>Amazon VPC – Subnets, Route Tables, IGW, NAT Gateway, Peering</li>
+            <li>Amazon S3 – Buckets & Access Control</li>
+            <li>SNS & SQS – Notifications & Queues</li>
+            <li>AWS Lambda – Serverless compute</li>
+            <li>Linux / System Administration</li>
+            <li>Monitoring & Observability</li>
+        </ul>
+    </div>
+
+    <!-- Projects -->
+    <div class="section">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Serverless Image Uploader</strong> – S3 upload link, Lambda trigger, SNS email notification.</li>
+            <li><strong>VPC & IAM Setup</strong> – Created secure VPC subnets, routing, and IAM least-privilege roles.</li>
+        </ul>
+    </div>
+
+    <!-- Declaration -->
+    <div class="section">
+        <h2>Declaration</h2>
+        <p>
+            I hereby declare that all the information provided above is true and correct to the best of my knowledge 
+            and belief.
+        </p>
+        <p><strong>– Syed Khalid</strong></p>
+    </div>
+
+    <!-- Contact -->
+    <div class="section">
+        <h2>Contact</h2>
+        <p>Email: syedkhalid783.com</p>
+        <p>Phone: +91-7396526834</p>
+        <p>Location: India,karnataka,bangaluru</p>
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2025 Syed Khalid — Portfolio
+</div>
+
+</body>
+</html>
